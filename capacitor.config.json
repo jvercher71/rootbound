@@ -1,0 +1,20 @@
+{
+  "appId": "com.verchertechnologies.rootbound",
+  "appName": "Rootbound",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0d0a1a",
+      "showSpinner": false,
+      "launchFadeOutDuration": 400
+    }
+  },
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#0d0a1a",
+    "preferredContentMode": "mobile",
+    "allowsLinkPreview": false,
+    "scrollEnabled": false
+  }
+}
